@@ -1,0 +1,15 @@
+[E7/flood_defended seed 1] lost: 0 unverified: 0 failed: 0 rows: 23463
+[E7/flood_defended seed 2] lost: 0 unverified: 0 failed: 0 rows: 23461
+[E7/flood_defended seed 3] lost: 0 unverified: 0 failed: 0 rows: 23474
+[E7/flood_defended seed 4] lost: 0 unverified: 0 failed: 0 rows: 23488
+[E7/flood_defended seed 5] lost: 0 unverified: 0 failed: 0 rows: 23545
+[E7/flood_no_timeouts seed 1] lost: 0 unverified: 0 failed: 698 rows: 22251
+[E7/flood_no_timeouts seed 2] lost: 0 unverified: 0 failed: 699 rows: 22264
+[E7/flood_no_timeouts seed 3] lost: 0 unverified: 0 failed: 700 rows: 22273
+[E7/flood_no_timeouts seed 4] lost: 0 unverified: 0 failed: 699 rows: 22305
+[E7/flood_no_timeouts seed 5] lost: 0 unverified: 0 failed: 699 rows: 22313
+[E4/per_request_server_closes seed 1] lost: 0 unverified: 0 failed: 0 rows: 57482
+[E4/per_request_server_closes seed 2] lost: 0 unverified: 0 failed: 0 rows: 57464
+[E4/per_request_server_closes seed 3] lost: 0 unverified: 0 failed: 0 rows: 57330
+[E4/per_request_server_closes seed 4] lost: 0 unverified: 0 failed: 0 rows: 57456
+[E4/per_request_server_closes seed 5] lost: 0 unverified: 0 failed: 0 rows: 57774
