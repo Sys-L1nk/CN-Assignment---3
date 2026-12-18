@@ -1,0 +1,15 @@
+Total: 32
+TCP:   9504 (estab 5, closed 9494, orphaned 0, timewait 9494)
+
+Transport Total     IP        IPv6
+RAW	  0         0         0        
+UDP	  0         0         0        
+TCP	  10        10        0        
+INET	  10        10        0        
+FRAG	  0         0         0        
+
+
+# ss -tin sport = :9000 (first 40 lines)
+State      Recv-Q Send-Q Local Address:Port Peer Address:Port Process
+FIN-WAIT-1 0      52         127.0.0.1:9000    127.0.0.1:38890
+	 bbr wscale:10,10 rto:204 rtt:0.013/0.011 ato:40 mss:32768 pmtu:65535 rcvmss:536 advmss:65483 cwnd:11 bytes_sent:184 bytes_acked:133 bytes_received:114 segs_out:4 segs_in:5 data_segs_out:2 data_segs_in:2 bbr:(bw:6553593744bps,mrtt:0.01,pacing_gain:2.88672,cwnd_gain:2.88672) send 221814153846bps lastsnd:4 lastrcv:4 lastack:4 pacing_rate 749168640000bps delivery_rate 6553600000bps delivered:2 app_limited busy:4ms unacked:2 rcv_space:65483 rcv_ssthresh:65483 minrtt:0.01 snd_wnd:65536

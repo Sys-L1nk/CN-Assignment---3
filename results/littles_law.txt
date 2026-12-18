@@ -1,0 +1,5 @@
+results/E1/V3_n2000                      lambda=  257.2/s  W=    1.47 ms  lambda*W=   0.38  observed L=   0.19
+results/E1/V1_n4000                      lambda=  523.6/s  W=  107.04 ms  lambda*W=  56.00  observed L=  50.89
+results/E3/group_disk5ms                 lambda=  200.2/s  W=    9.59 ms  lambda*W=   1.92  observed L=   1.90
+results/E3/each_disk5ms                  lambda=  153.7/s  W= 2712.70 ms  lambda*W= 416.88  observed L= 418.74
+results/E3/group20ms_disk0ms             lambda=  200.0/s  W=   14.78 ms  lambda*W=   2.96  observed L=   2.77
