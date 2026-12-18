@@ -1,7 +1,0 @@
-1797541081.344025 IP 127.0.0.1.9200 > 127.0.0.1.50994: Flags [.], ack 542, win 64, options [nop,nop,TS val 1720077790 ecr 50505117], length 0
-1797541081.345303 IP 127.0.0.1.9200 > 127.0.0.1.50994: Flags [P.], seq 451:502, ack 542, win 64, options [nop,nop,TS val 1720077791 ecr 50505117], length 51
-1797541081.350589 IP 127.0.0.1.50994 > 127.0.0.1.9200: Flags [P.], seq 542:546, ack 502, win 64, options [nop,nop,TS val 50505124 ecr 1720077791], length 4
-1797541081.350612 IP 127.0.0.1.50994 > 127.0.0.1.9200: Flags [P.], seq 546:600, ack 502, win 64, options [nop,nop,TS val 50505124 ecr 1720077791], length 54
-1797541081.350786 IP 127.0.0.1.9200 > 127.0.0.1.50994: Flags [.], ack 600, win 64, options [nop,nop,TS val 1720077797 ecr 50505124], length 0
-1797541081.352147 IP 127.0.0.1.9200 > 127.0.0.1.50994: Flags [P.], seq 502:553, ack 600, win 64, options [nop,nop,TS val 1720077798 ecr 50505124], length 51
-1797541081.357401 IP 127.0.0.1.50994 > 127.0.0.1.9200: Flags [P.], seq 600:604, ack 553, win 64, options [nop,nop,TS val 50505130 ecr 1720077798], length 4

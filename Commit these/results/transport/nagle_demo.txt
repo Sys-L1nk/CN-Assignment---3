@@ -1,4 +1,0 @@
-split=True nagle=False: mean 1.57 ms, p50 1.49 ms, p99 2.71 ms
-split=False nagle=False: mean 1.45 ms, p50 1.38 ms, p99 3.10 ms
-split=True nagle=True: mean 43.30 ms, p50 42.93 ms, p99 47.37 ms
-split=False nagle=True: mean 1.42 ms, p50 1.39 ms, p99 2.98 ms
